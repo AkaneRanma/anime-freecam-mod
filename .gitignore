@@ -1,0 +1,9 @@
+FreeCam/input.txt
+FreeCam/active.txt
+FreeCam/enabled.txt
+FreeCam/voice_map.txt
+FreeCam/voice_active.txt
+FreeCam/voice_log_resolved.txt
+FreeCam/voice_log_path.txt
+FreeCam/Scripts/*.bak*
+*.log
