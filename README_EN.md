@@ -3,6 +3,8 @@ English | [中文](README.md)
 FreeCam — Free Camera Unlock Mod for a Certain Anime-Style Game
 ===============================================================
 
+> **AI-authored notice:** All code and documentation in this project were written entirely by AI. For learning and entertainment use only; use at your own risk.
+
 Adds a freely movable camera to a third-person anime-style game.
 Client-side only; it does not modify the game files themselves.
 
